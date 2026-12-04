@@ -1,7 +1,11 @@
 # ignore the bin folder and all its contents
 bin/
+.gradle/
 *.class
+# ignore regenerable Gradle metadata files
+*.bin
+*.lock
 # ignore every pdf file
-*. pdf
+*.pdf
 # rule exception (beginning with a !): pdf files named 'myImportantFile.pdf' should be tracked
-! my ImportantFile.pdf
+!myImportantFile.pdf
